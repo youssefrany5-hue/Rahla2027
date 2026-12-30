@@ -3,14 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101827">
   <meta name="description" content="رحلة 2027 - متابعة العمل والأهداف والتعلم والإنجازات">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="manifest" href="manifest.webmanifest">
   <style>
 :root{--bg:#0b1220;--panel:#121e30;--panel2:#19283d;--line:#263851;--text:#edf3fb;--muted:#9dafc6;--accent:#7db7f2;--accent2:#315f8e;--green:#53c69a;--red:#ef8585;--gold:#e7bd70;--shadow:0 12px 30px #0003}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#15253a 0,#0b1220 48%);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.app-shell{max-width:1000px;margin:auto;padding:0 16px 32px}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:sticky;top:0;background:#0b1220eF;backdrop-filter:blur(12px);z-index:5}.brand{display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--muted)}.brand-year{font-size:22px;font-weight:800;color:var(--text);line-height:1.2}.icon-btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:12px;width:42px;height:42px;font-size:20px}.profile-strip{display:flex;align-items:center;gap:10px;padding:14px 0;color:var(--muted);font-size:13px}.profile-strip select{max-width:130px}.sync-state{margin-right:auto;color:var(--green);font-size:11px}.sync-state i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:5px}.panel{background:linear-gradient(145deg,#15243a,#101b2b);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}.hero{padding:24px;background:linear-gradient(130deg,#1c3552,#142238 65%,#172b40)}.eyebrow{color:var(--accent);font-size:12px;margin:0 0 6px}.hero h1,.page-title h1{font-size:26px;margin:0;font-weight:800}.muted{color:var(--muted)}.hero .muted{font-size:13px}.year-progress{height:8px;background:#ffffff18;border-radius:30px;overflow:hidden;margin:22px 0 8px}.year-progress div{height:100%;width:0;background:linear-gradient(90deg,#4c91d0,#8ec8fa);border-radius:30px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.between span{font-size:12px;color:var(--muted)}.section-heading{display:flex;align-items:center;justify-content:space-between;margin:24px 2px 12px}.section-heading h2,.panel h2{font-size:17px;margin:0 0 8px}.section-heading .muted{font-size:11px}.stage-list{display:grid;gap:10px}.stage-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center}.stage-number{width:36px;height:36px;border-radius:12px;background:#223a56;color:var(--accent);display:grid;place-items:center;font-weight:800}.stage-card h3{font-size:14px;margin:0 0 3px}.stage-card p{font-size:11px;color:var(--muted);margin:0}.stage-card.locked{opacity:.62}.stage-card.current{border-color:#5288bd;box-shadow:inset -3px 0 #78b6ee}.stage-percent{font-size:12px;color:var(--accent);white-space:nowrap}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}.stat{margin:0;padding:14px}.stat span{font-size:11px;color:var(--muted);display:block}.stat strong{font-size:19px;display:block;margin-top:7px}.insight-panel{border-color:#315477}.tag{font-size:10px;background:#203b58;color:#9bcafa;border-radius:20px;padding:4px 9px}.insight-panel p{font-size:13px;line-height:1.9;margin-bottom:0}.quick-actions h2{margin-bottom:12px}.action-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.primary-btn,.secondary-btn,.file-btn{border:0;border-radius:12px;padding:11px 14px;font-weight:700;font-size:13px;text-align:center;display:inline-flex;justify-content:center;align-items:center;min-height:44px}.primary-btn{background:linear-gradient(120deg,#4e91cf,#3977b5);color:#fff}.secondary-btn,.file-btn{background:#203149;color:#dce9f8;border:1px solid #304761}.small{min-height:34px;padding:5px 10px;font-size:11px}.page{display:none;padding:8px 0 20px}.page.active{display:block}.page-title{display:flex;justify-content:space-between;align-items:center;margin:10px 2px 18px}.page-title h1{font-size:24px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.form-grid label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:6px}.form-grid input,.form-grid select,.form-grid textarea,.profile-strip select{width:100%;background:#0c1726;color:var(--text);border:1px solid #2b405b;border-radius:10px;padding:10px 11px;outline:none;min-width:0}.form-grid input:focus,.form-grid textarea:focus,.form-grid select:focus{border-color:var(--accent)}.form-grid textarea{resize:vertical}.full{grid-column:1/-1}.form-actions{display:flex;gap:9px}.calc-box{background:#0c1726;border:1px solid #263c56;border-radius:13px;padding:12px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.calc-box div{display:flex;flex-direction:column;gap:3px}.calc-box span{font-size:11px;color:var(--muted)}.calc-box strong{font-size:16px}.record-list{display:grid;gap:9px;margin-top:12px}.record{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}.record-top{display:flex;justify-content:space-between;gap:8px}.record h3{font-size:14px;margin:0}.record p{font-size:12px;line-height:1.8;color:var(--muted);margin:6px 0 0;white-space:pre-wrap}.record-meta{font-size:10px;color:var(--muted);margin-top:6px}.record-actions{display:flex;gap:7px;margin-top:9px}.record-actions button{background:#203149;color:#dce9f8;border:1px solid #304761;border-radius:8px;padding:5px 10px;font-size:11px}.record-actions .danger{color:#ffaaaa}.notice{background:#1a2b40;border:1px solid #34516f;border-radius:13px;padding:13px;font-size:12px;line-height:1.9;color:#c7d7e9;margin-bottom:14px}.notice.warning{border-color:#8a6c3a;background:#30291d;color:#f0d9a9}.calendar-panel{padding:14px}.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:16px}.calendar-cell{min-height:42px;border-radius:9px;background:#0d1929;display:grid;place-items:center;font-size:12px;color:#b9c9dc;position:relative}.calendar-cell.head{background:transparent;color:var(--muted);min-height:26px;font-size:10px}.calendar-cell.worked{background:#174536;color:#9be2c3}.calendar-cell.off{background:#4b3b21;color:#f1d28e}.calendar-cell.missed{background:#482a31;color:#f3a5a5}.calendar-cell.today{outline:1px solid var(--accent)}.legend{display:flex;gap:15px;justify-content:center;margin-top:15px;font-size:10px;color:var(--muted)}.dot{width:8px;height:8px;display:inline-block;border-radius:50%;margin-left:4px}.dot.worked{background:var(--green)}.dot.off{background:var(--gold)}.dot.missed{background:var(--red)}.report-summary{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}.report-summary div{background:#0d1929;padding:12px;border-radius:10px}.report-summary span{display:block;color:var(--muted);font-size:10px}.report-summary strong{display:block;font-size:17px;margin-top:5px}.file-btn{position:relative;overflow:hidden}.file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer}.drawer{position:fixed;z-index:20;top:0;right:0;bottom:0;width:min(82vw,320px);background:#101d2e;border-left:1px solid var(--line);padding:18px;overflow:auto;box-shadow:var(--shadow)}.drawer.hidden,.scrim.hidden,.hidden{display:none!important}.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.nav-item{display:block;width:100%;text-align:right;background:transparent;color:#d7e4f3;border:0;border-radius:10px;padding:11px;margin:3px 0;font-size:13px}.nav-item.active,.nav-item:hover{background:#203750;color:#91c6fa}.drawer-foot{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:18px;line-height:1.8}.scrim{position:fixed;inset:0;background:#0009;z-index:19}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#203c56;color:white;border:1px solid #42698d;padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:50;font-size:12px;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.bottom-note{text-align:center;color:#71859e;font-size:10px;padding:10px}.empty{color:var(--muted);text-align:center;padding:24px;background:#111d2c;border-radius:12px;font-size:12px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#15253a 0,#0b1220 48%);color:var(--text);font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.app-shell{max-width:1000px;margin:auto;padding:0 16px 32px}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;position:sticky;top:0;background:#0b1220eF;backdrop-filter:blur(12px);z-index:5}.brand{display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--muted)}.brand-year{font-size:22px;font-weight:800;color:var(--text);line-height:1.2}.icon-btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:12px;width:42px;height:42px;font-size:20px}.profile-strip{display:flex;align-items:center;gap:10px;padding:14px 0;color:var(--muted);font-size:13px}.profile-strip select{max-width:130px}.sync-state{margin-right:auto;color:var(--green);font-size:11px}.sync-state i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:5px}.panel{background:linear-gradient(145deg,#15243a,#101b2b);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}.hero{padding:24px;background:linear-gradient(130deg,#1c3552,#142238 65%,#172b40)}.eyebrow{color:var(--accent);font-size:12px;margin:0 0 6px}.hero h1,.page-title h1{font-size:26px;margin:0;font-weight:800}.muted{color:var(--muted)}.hero .muted{font-size:13px}.year-progress{height:8px;background:#ffffff18;border-radius:30px;overflow:hidden;margin:22px 0 8px}.year-progress div{height:100%;width:0;background:linear-gradient(90deg,#4c91d0,#8ec8fa);border-radius:30px}.between{display:flex;align-items:center;justify-content:space-between;gap:10px}.between span{font-size:12px;color:var(--muted)}.section-heading{display:flex;align-items:center;justify-content:space-between;margin:24px 2px 12px}.section-heading h2,.panel h2{font-size:17px;margin:0 0 8px}.section-heading .muted{font-size:11px}.stage-list{display:grid;gap:10px}.stage-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center}.stage-number{width:36px;height:36px;border-radius:12px;background:#223a56;color:var(--accent);display:grid;place-items:center;font-weight:800}.stage-card h3{font-size:14px;margin:0 0 3px}.stage-card p{font-size:11px;color:var(--muted);margin:0}.stage-card.locked{opacity:.62}.stage-card.current{border-color:#5288bd;box-shadow:inset -3px 0 #78b6ee}.stage-percent{font-size:12px;color:var(--accent);white-space:nowrap}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}.stat{margin:0;padding:14px}.stat span{font-size:11px;color:var(--muted);display:block}.stat strong{font-size:19px;display:block;margin-top:7px}.insight-panel{border-color:#315477}.tag{font-size:10px;background:#203b58;color:#9bcafa;border-radius:20px;padding:4px 9px}.insight-panel p{font-size:13px;line-height:1.9;margin-bottom:0}.quick-actions h2{margin-bottom:12px}.action-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.primary-btn,.secondary-btn,.file-btn{border:0;border-radius:12px;padding:11px 14px;font-weight:700;font-size:13px;text-align:center;display:inline-flex;justify-content:center;align-items:center;min-height:44px}.primary-btn{background:linear-gradient(120deg,#3572b0,#3977b5);color:#fff}.secondary-btn,.file-btn{background:#203149;color:#dce9f8;border:1px solid #304761}.small{min-height:34px;padding:5px 10px;font-size:11px}.page{display:none;padding:8px 0 20px}.page.active{display:block}.page-title{display:flex;justify-content:space-between;align-items:center;margin:10px 2px 18px}.page-title h1{font-size:24px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.form-grid label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:6px}.form-grid input,.form-grid select,.form-grid textarea,.profile-strip select{width:100%;background:#0c1726;color:var(--text);border:1px solid #2b405b;border-radius:10px;padding:10px 11px;outline:none;min-width:0}.form-grid input:focus,.form-grid textarea:focus,.form-grid select:focus{border-color:var(--accent)}.form-grid textarea{resize:vertical}.full{grid-column:1/-1}.form-actions{display:flex;gap:9px}.calc-box{background:#0c1726;border:1px solid #263c56;border-radius:13px;padding:12px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.calc-box div{display:flex;flex-direction:column;gap:3px}.calc-box span{font-size:11px;color:var(--muted)}.calc-box strong{font-size:16px}.record-list{display:grid;gap:9px;margin-top:12px}.record{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px}.record-top{display:flex;justify-content:space-between;gap:8px}.record h3{font-size:14px;margin:0}.record p{font-size:12px;line-height:1.8;color:var(--muted);margin:6px 0 0;white-space:pre-wrap}.record-meta{font-size:10px;color:var(--muted);margin-top:6px}.record-actions{display:flex;gap:7px;margin-top:9px}.record-actions button{background:#203149;color:#dce9f8;border:1px solid #304761;border-radius:8px;padding:5px 10px;font-size:11px}.record-actions .danger{color:#ffaaaa}.notice{background:#1a2b40;border:1px solid #34516f;border-radius:13px;padding:13px;font-size:12px;line-height:1.9;color:#c7d7e9;margin-bottom:14px}.notice.warning{border-color:#8a6c3a;background:#30291d;color:#f0d9a9}.calendar-panel{padding:14px}.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:16px}.calendar-cell{min-height:42px;border-radius:9px;background:#0d1929;display:grid;place-items:center;font-size:12px;color:#b9c9dc;position:relative}.calendar-cell.head{background:transparent;color:var(--muted);min-height:26px;font-size:10px}.calendar-cell.worked{background:#174536;color:#9be2c3}.calendar-cell.off{background:#4b3b21;color:#f1d28e}.calendar-cell.missed{background:#482a31;color:#f3a5a5}.calendar-cell.today{outline:1px solid var(--accent)}.legend{display:flex;gap:15px;justify-content:center;margin-top:15px;font-size:10px;color:var(--muted)}.dot{width:8px;height:8px;display:inline-block;border-radius:50%;margin-left:4px}.dot.worked{background:var(--green)}.dot.off{background:var(--gold)}.dot.missed{background:var(--red)}.report-summary{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}.report-summary div{background:#0d1929;padding:12px;border-radius:10px}.report-summary span{display:block;color:var(--muted);font-size:10px}.report-summary strong{display:block;font-size:17px;margin-top:5px}.file-btn{position:relative;overflow:hidden}.file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer}.drawer{position:fixed;z-index:20;top:0;right:0;bottom:0;width:min(82vw,320px);background:#101d2e;border-left:1px solid var(--line);padding:18px;overflow:auto;box-shadow:var(--shadow)}.drawer.hidden,.scrim.hidden,.hidden{display:none!important}.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.nav-item{display:block;width:100%;text-align:right;background:transparent;color:#d7e4f3;border:0;border-radius:10px;padding:11px;margin:3px 0;font-size:13px}.nav-item.active,.nav-item:hover{background:#203750;color:#91c6fa}.drawer-foot{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:18px;line-height:1.8}.scrim{position:fixed;inset:0;background:#0009;z-index:19}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#203c56;color:white;border:1px solid #42698d;padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:50;font-size:12px;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.bottom-note{text-align:center;color:#71859e;font-size:10px;padding:10px}.empty{color:var(--muted);text-align:center;padding:24px;background:#111d2c;border-radius:12px;font-size:12px}
 @media(min-width:700px){.stats-grid{grid-template-columns:repeat(4,1fr)}.stage-list{grid-template-columns:repeat(2,1fr)}.hero{padding:30px}.app-shell{padding-left:24px;padding-right:24px}}
 @media(max-width:420px){.app-shell{padding:0 11px 25px}.panel{padding:14px}.form-grid{gap:10px}.hero h1{font-size:23px}.stat strong{font-size:16px}.calc-box{gap:8px}.calc-box strong{font-size:14px}}
 
@@ -19,7 +17,6 @@
 .audit-json{direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#0a1422;border:1px solid var(--line);padding:10px;border-radius:10px;color:#c9d8e9;font-size:10px;max-height:260px;overflow:auto}
 details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px}
 
-#page-sync button{background:#203149;color:#dce9f8;border:1px solid #304761;border-radius:12px}
 .sub{margin-top:28px}.sub>h2{font-size:18px}.page h3{font-size:13px;margin:14px 0 6px}
 .page input:not([type=checkbox]):not([type=range]):not([type=file]),.page select,.page textarea,.modal input,.modal select,.modal textarea{background:#0c1726;color:var(--text);border:1px solid #2b405b;border-radius:10px;padding:10px;max-width:100%}
 .page label.muted{display:block;margin:8px 0;font-size:12px}.page label.muted input{width:100%}
@@ -31,6 +28,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
 .record p{overflow-wrap:anywhere}#syncFlag{color:var(--gold)}#printRoot{display:none}
 @media print{body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.app-shell,.toast,.modal-wrap{display:none!important}#printRoot{display:block}#printRoot .no-print{display:none!important}#printRoot .panel,#printRoot .report-summary div{background:#fff;color:#111;box-shadow:none;border:1px solid #ccc}#printRoot span{color:#333}}
 #txFilter{min-width:0;max-width:55%}
+.goal-card{grid-column:1/-1}.stack{display:grid;gap:8px;margin:8px 0}.record a{color:var(--accent);overflow-wrap:anywhere}
 </style>
   <title>رحلة 2027</title>
 <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b1220">
@@ -54,7 +52,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
           <div class="year-progress"><div id="yearProgressBar"></div></div>
           <div class="between"><span id="yearProgressText">٠٪ من السنة</span><span id="daysLeft">—</span></div>
         </div>
-<div class="stats-grid" id="topStats"><article class="stat panel"><span>إجمالي الدخل</span><strong id="incomeAll">٠</strong></article><article class="stat panel"><span>نسبة الهدف الشهري</span><strong id="monthGoal">٠</strong></article><article class="stat panel"><span>الموعد المتوقع لإنهاء المرحلة الحالية</span><strong id="stageEta">٠</strong></article><article class="stat panel"><span>إجمالي الاحتياطي (٥٪)</span><strong id="reserveAll">٠</strong></article><article class="stat panel"><span>أرصدة الحسابات (بدون السيولة)</span><strong id="accountsAll">٠</strong></article></div>
+<div class="stats-grid" id="topStats"><article class="stat panel goal-card"><span>هدف الشهر (إحنا الاتنين)</span><strong id="monthTarget">٠</strong><span id="monthGoalInfo"></span><span>نسبة الإنجاز: <b id="monthGoal">—</b></span></article><article class="stat panel"><span>إجمالي الدخل</span><strong id="incomeAll">٠</strong></article><article class="stat panel"><span>الموعد المتوقع لإنهاء المرحلة الحالية</span><strong id="stageEta">٠</strong></article><article class="stat panel"><span>إجمالي الاحتياطي (٥٪)</span><strong id="reserveAll">٠</strong></article><article class="stat panel"><span>أرصدة الحسابات (بدون السيولة)</span><strong id="accountsAll">٠</strong></article></div>
 <div id="alertBox"></div><article class="panel"><label>التقدم خلال <select id="chartView"><option value="week">الأسبوع</option><option value="month">الشهر</option><option value="year">السنة</option></select></label><div id="chartBox"></div></article>
         <div class="section-heading"><h2>رحلة المراحل</h2><span class="muted" id="stageStatus">المرحلة الحالية</span></div>
         <div id="stageCards" class="stage-list"></div>
@@ -133,7 +131,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
           <button class="primary-btn full" type="submit">تسجيل السداد وتحديث المتبقي</button>
         </form>
         <div id="debtList" class="record-list"></div>
-      <div class="sub"><h2>استحقاق وأولوية الديون</h2><form id="duesForm"><label>الدين<select id="dDebt" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"></select></label><label>تاريخ الاستحقاق<input id="dDate" type="date" required style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"></label><label>الأولوية<select id="dPri" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"><option>1</option><option>2</option><option>3</option></select></label><button style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px">حفظ</button></form><div id="duesList"></div></div></section>
+      <div class="sub"><h2>استحقاق وأولوية الديون</h2><form id="duesForm" class="panel form-grid"><label class="full">الدين<select id="dDebt"></select></label><label class="full">تاريخ الاستحقاق<input id="dDate" type="date" required></label><label class="full">الأولوية<select id="dPri"><option>1</option><option>2</option><option>3</option></select></label><button class="primary-btn full">حفظ</button></form><div id="duesList"></div></div></section>
 
       <section class="page" id="page-stages">
         <div class="page-title"><div><p class="eyebrow">الخطة الكبرى</p><h1>المراحل السبع</h1></div></div>
@@ -141,7 +139,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
         <div id="stageDetails" class="stage-list"></div>
       <div class="sub"><h2>الإجازات المخططة (منها امتحانات نص الترم)</h2><form id="holidayForm" class="panel form-grid"><label class="full">اسم الإجازة<input id="hTitle" required></label><label>من<input type="date" id="hFrom" required></label><label>إلى<input type="date" id="hTo" required></label><button class="primary-btn full">إضافة إجازة</button></form><div id="holidayList" class="record-list"></div></div><div class="sub"><h2>ميزانية الرحلة</h2><form id="tripForm" class="panel form-grid"><label>بداية الرحلة<input type="date" id="tripStart" required></label><label>المدة (يوم)<input type="number" id="tripDays" min="1" max="90" required></label><button class="primary-btn full">حفظ</button></form><div id="tripSummary"></div>
 <h2>مصروفات الرحلة العادية</h2><form id="tripExForm" class="panel form-grid"><label class="full">البيان<input id="tripExNote" required></label><label>المبلغ<input type="number" id="tripExAmount" min="0.01" step="0.01" required></label><label>التاريخ<input type="date" id="tripExDate" required></label><button class="primary-btn full">إضافة مصروف</button></form><div id="tripList" class="record-list"></div>
-<h2>استثناءات ميزانية الرحلة</h2><form id="txExForm" class="panel form-grid"><label class="full">نوع العملية<select id="txExType"><option value="withdraw">مبلغ أخذناه من المدخرات لظرف طارئ</option><option value="deposit">فائض ميزانية الرحلة أضفناه للمدخرات</option></select></label><label>الحساب (المصدر أو الوجهة)<select id="txExAccount"></select></label><label>المبلغ<input type="number" id="txExAmount" min="0.01" step="0.01" required></label><label>التاريخ<input type="date" id="txExDate" required></label><label class="full">السبب<input id="txExNote" required></label><button class="primary-btn full">تسجيل الاستثناء</button></form><div id="tripExList" class="record-list"></div></div><div class="sub"><h2>شروط المراحل</h2><form id="reqsForm" class="panel"><label>المرحلة<select id="rStage" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"></select></label><label>الشرط<input id="rText" type="text" required style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"></label><label>الحالة<select id="rDone" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px"><option>لسه</option><option>تم</option></select></label><button style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:4px 0 8px">حفظ</button></form><div id="reqsList"></div></div></section>
+<h2>استثناءات ميزانية الرحلة</h2><form id="txExForm" class="panel form-grid"><label class="full">نوع العملية<select id="txExType"><option value="withdraw">مبلغ أخذناه من المدخرات لظرف طارئ</option><option value="deposit">فائض ميزانية الرحلة أضفناه للمدخرات</option></select></label><label>الحساب (المصدر أو الوجهة)<select id="txExAccount"></select></label><label>المبلغ<input type="number" id="txExAmount" min="0.01" step="0.01" required></label><label>التاريخ<input type="date" id="txExDate" required></label><label class="full">السبب<input id="txExNote" required></label><button class="primary-btn full">تسجيل الاستثناء</button></form><div id="tripExList" class="record-list"></div></div><div class="sub"><h2>شروط المراحل</h2><form id="reqsForm" class="panel form-grid"><label class="full">المرحلة<select id="rStage"></select></label><label class="full">الشرط<input id="rText" type="text" required></label><label class="full">الحالة<select id="rDone"><option>لسه</option><option>تم</option></select></label><button class="primary-btn full">حفظ</button></form><div id="reqsList"></div></div></section>
 
       <section class="page" id="page-growth"><div class="page-title"><div><p class="eyebrow">تعلم ← تطبيق ← نتيجة</p><h1>بناء القدرات</h1></div></div><form id="abilityForm" class="panel form-grid"><label class="full">مهارة جديدة<input id="abName" required placeholder="مثال: التسويق الإلكتروني"></label><button class="primary-btn full">إضافة مهارة</button></form><details class="panel fold"><summary>＋ كورس</summary><form id="learningForm" class="panel form-grid">
           <label>اسم الكورس<input id="learnTitle" required></label>
@@ -161,7 +159,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
           <label class="full">الوصف<textarea id="achDesc" rows="3"></textarea></label>
           <label class="full">رابط مرفق (اختياري)<input id="achLink" type="url" placeholder="رابط صورة أو مستند"></label>
           <label>المهارة<select id="achAbility" data-src="abilities"></select></label><label>المشروع<select id="achProject" data-src="projects"></select></label><button class="primary-btn full" type="submit">إضافة الإنجاز</button>
-        </form></details><details class="panel fold"><summary>العملاء</summary><form id="cForm"><label style="display:block;margin:8px 0">اسم العميل<input id="cName" type="text" required style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><label style="display:block;margin:8px 0">التواصل<input id="cPhone" type="text"  style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><label>الحالة</label><select id="cStatus" style="display:block;width:100%;padding:10px;font:inherit;margin:8px 0"><option>محتمل</option><option>حالي</option><option>منتهي</option></select><label style="display:block;margin:8px 0">الخطوة التالية<input id="cNext" type="text"  style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><label style="display:block;margin:8px 0">الإيراد<input id="cRev" type="number" min=0 style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><label style="display:block;margin:8px 0">التكلفة<input id="cCost" type="number" min=0 style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><button style="display:block;width:100%;padding:10px;font:inherit;margin:8px 0">حفظ العميل</button></form><label style="display:block;margin:8px 0">بحث<input id="cSearch" type="search"  style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit"></label><div id="cList"></div></details><div id="growthMap"></div></section><section class="page" id="page-smart"><h2>المساعد والتحليل</h2><div id="smartBox"></div></section><section class="page" id="page-reports">
+        </form></details><details class="panel fold"><summary>العملاء</summary><form id="cForm" class="panel form-grid"><label class="full">اسم العميل<input id="cName" type="text" required></label><label class="full">التواصل<input id="cPhone" type="text"></label><label class="full">الحالة<select id="cStatus"><option>محتمل</option><option>حالي</option><option>منتهي</option></select></label><label class="full">الخطوة التالية<input id="cNext" type="text"></label><label class="full">الإيراد<input id="cRev" type="number" min=0></label><label class="full">التكلفة<input id="cCost" type="number" min=0></label><button class="primary-btn full">حفظ العميل</button></form><div class="form-grid"><label class="full">بحث<input id="cSearch" type="search"></label></div><div id="cList"></div></details><div id="growthMap"></div></section><section class="page" id="page-smart"><h2>المساعد والتحليل</h2><div id="smartBox"></div></section><section class="page" id="page-reports">
         <div class="page-title"><div><p class="eyebrow">حصيلة الرحلة</p><h1>التقارير والنسخ الاحتياطي</h1></div></div>
         <div class="panel report-panel print-area">
           <h2>الملخص الكامل</h2>
@@ -191,24 +189,24 @@ details summary{cursor:pointer;color:var(--accent);font-size:12px;margin-top:8px
         <div id="auditList" class="record-list"></div>
       </section>
 
-      <section class="page" id="page-sync"><h2>المزامنة</h2><form id="syncForm"><input id="syEmail" type="email" placeholder="الإيميل" autocomplete="username" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:6px 0"><input id="syPass" type="password" placeholder="الباسورد" autocomplete="current-password" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:6px 0"><button style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:6px 0">دخول ومزامنة</button></form><button type="button" id="syNow" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:6px 0">زامن الآن</button><button type="button" id="syOut" style="display:block;width:100%;box-sizing:border-box;padding:10px;font:inherit;margin:6px 0">خروج</button><p id="syState" role="status">لم تسجل الدخول.</p><div id="conflictBox"></div></section><section class="page" id="page-settings">
+      <section class="page" id="page-sync"><h2>المزامنة</h2><form id="syncForm" class="panel form-grid"><input id="syEmail" class="full" type="email" placeholder="الإيميل" autocomplete="username"><input id="syPass" class="full" type="password" placeholder="الباسورد" autocomplete="current-password"><button class="primary-btn full">دخول ومزامنة</button></form><div class="stack"><button type="button" id="syNow" class="secondary-btn">زامن الآن</button><button type="button" id="syOut" class="secondary-btn">خروج</button></div><p id="syState" role="status">لم تسجل الدخول.</p><div id="conflictBox"></div></section><section class="page" id="page-settings">
         <div class="page-title"><div><p class="eyebrow">تفضيلات التطبيق</p><h1>الإعدادات</h1></div></div>
         <div class="panel form-grid">
-          <label>الهدف اليومي لكل شخص (جنيه)<input id="dailyGoal" type="number" min="1" value="3000"></label>
+          <label>الهدف اليومي لكم الاتنين (جنيه)<input id="dailyGoal" type="number" min="1" value="3000"></label>
           <label>ميزانية شخصية شهرية لكل واحد (على الجهاز ده)<input id="monthlyBudget" type="number" min="0"></label><label>ميزانية أسبوعية لكل واحد<input id="weeklyBudget" type="number" min="0"></label><label>المخصص اليومي لكل واحد<input id="allowRate" type="number" min="0"></label><label>بداية حساب المخصص<input id="allowStart" type="date"></label><label class="check full"><input id="allowAll" type="checkbox"> خصم كل المصروف الشخصي (أيام الشغل وغيرها) من المخصص التراكمي</label>
           <label>نسبة العشور %<input id="titheRate" type="number" min="0" max="100" value="10"></label>
-          <button class="primary-btn full" id="saveSettings">حفظ الإعدادات</button>
+          <p class="muted full">تغيير الهدف أو المخصص أو خيار الخصم بيعيد حساب نسب الفترات اللي فاتت.</p><button class="primary-btn full" id="saveSettings">حفظ الإعدادات</button>
         </div>
         <div class="notice warning">أي حد معاه الموبايل يقدر يشوف البيانات. اقفل جهازك بكلمة سر.</div>
       </section>
     </main>
-<footer class="bottom-note">رحلة ٢٠٢٧ · إصدار ٣.٢</footer></div>
+<footer class="bottom-note">رحلة ٢٠٢٧ · إصدار ٣.٣.١</footer></div>
 <div id="toast" class="toast" role="status"></div>
 <div id="printRoot"></div>
 <script>
 (() => {
 "use strict";
-const KEY="rahla2027_v1", SCHEMA=5, RESERVE_RATE=5, STAGE2_DAYS=100;
+const KEY="rahla2027_v1", SCHEMA=6, AUDIT_MAX=200, RESERVE_RATE=5, STAGE2_DAYS=100;
 const $=id=>document.getElementById(id);
 const clone=v=>JSON.parse(JSON.stringify(v));
 const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
@@ -261,13 +259,14 @@ function migrate(input){
  const ids=new Set(a.audit.map(x=>x.id));
  (Array.isArray(raw.audit)?raw.audit:[]).filter(isObj).forEach(x=>{if(!ids.has(x.id)){ids.add(x.id);a.audit.push(x);}});
  out.audit=[];
+ a.audit=capAudit(a.audit);
  a.debts.forEach(d=>{if(!Array.isArray(d.payments))d.payments=[];});
  let st=Array.isArray(raw.stages)?raw.stages:null;
  if(st&&st.length===6){
   const d=defaultStages();
   out.stages=[d[0],...st.map((s,i)=>{const ap=s.approvals||{};const done=!!(ap.yousef||ap.michael||s.done);
    return {...d[i+1],...s,key:d[i+1].key,startDate:d[i+1].startDate,title:i===0?d[1].title:s.title||d[i+1].title,done,approvals:{yousef:done,michael:done},merged:true};})];
-  if(!(raw.schema>=SCHEMA))a.reqs.forEach(r=>{r.stage=String(Math.min(7,Number(r.stage)+1));});
+  if(!(raw.schema>=5))a.reqs.forEach(r=>{r.stage=String(Math.min(7,Number(r.stage)+1));});
  }else if(st&&st.length===7){const d=defaultStages();out.stages=st.map((s,i)=>({...d[i],...s}));}
  else out.stages=defaultStages();
  const s=isObj(raw.settings)?raw.settings:{};
@@ -280,6 +279,7 @@ function migrate(input){
   return x;})};
  const pe=isObj(sh.personal)?sh.personal:{};
  out.shared.personal={...pe,extra:(Array.isArray(pe.extra)?pe.extra:[]).filter(isObj),splits:isObj(pe.splits)?pe.splits:{}};
+ out.shared.deleted=isObj(sh.deleted)?sh.deleted:{};
  out.settings.allowAll=!!s.allowAll;
  out.trip={...base.trip,...(raw.trip||{})};out.car={...base.car,...(raw.car||{})};
  /* مسارات التعلم القديمة تتحول لمهارات مربوطة */
@@ -298,6 +298,46 @@ function recompute(x,rate){
  return x;
 }
 
+const capAudit=a=>[...a].sort((x,y)=>String(y.at||"").localeCompare(String(x.at||""))||String(y.id).localeCompare(String(x.id))).slice(0,AUDIT_MAX);
+
+/* ===== سجل الحذف: المحذوف بيخرج من القوائم، وبنحتفظ بعلامة حذف عشان المزامنة أو الاستعادة ما ترجعوش ===== */
+const delKey=(scope,id,parent)=>scope+(parent?"/"+parent:"")+":"+id;
+function arrOf(d,scope,parent){
+ if(scope==="tx")return d.shared.transactions;
+ if(scope==="extra")return d.shared.personal.extra;
+ if(scope==="payment")return d.users.yousef.debts.find(x=>x.id===parent)?.payments;
+ return d.users.yousef[scope];
+}
+/* المقارنة من غير الحقول المحسوبة */
+function bare(x,scope){const o=clone(x);delete o.restoredAt;if(scope==="work")for(const k of [...DERIVED,"titheRate"])delete o[k];return o;}
+/* بعد الدمج: محذوف ومحدش عدله = يفضل محذوف. اتعدل على جهاز تاني = تعارض والمستخدم يختار */
+function applyDeletes(d,server,conf,mine){
+ for(const [key,t] of Object.entries(d.shared.deleted)){
+  const arr=arrOf(d,t.scope,t.parent),i=arr?arr.findIndex(x=>x.id===t.item.id):-1;
+  if(i<0)continue;
+  const x=arr[i];
+  if(String(x.restoredAt||"")>t.at){delete d.shared.deleted[key];continue;}
+  if(same(bare(x,t.scope),bare(t.item,t.scope))){
+   arr.splice(i,1);
+   if(t.scope==="payment"&&server&&arrOf(server,t.scope,t.parent)?.some(p=>p.id===x.id)){const debt=d.users.yousef.debts.find(v=>v.id===t.parent);debt.remaining=r2(Math.min(+debt.original,+debt.remaining+ +x.amount));
+   }
+  }else{
+   conf.push({id:"del_"+key,type:"del",scope:t.scope,parent:t.parent,item:clone(x),at:new Date().toISOString()});
+   if(t.split&&!d.shared.personal.splits[x.id])d.shared.personal.splits[x.id]=t.split;
+   delete d.shared.deleted[key];
+  }
+ }
+ /* تعارض متبقي دين سببه بس دفعة اتلغت = مش تعارض حقيقي */
+ for(let j=conf.length-1;j>=0;j--){
+  const c=conf[j],q=c.path;if(!q||q[q.length-1]!=="remaining"||!q.includes("debts"))continue;
+  const debtId=q.find(k=>k.id!==undefined)?.id,debt=d.users.yousef.debts.find(v=>v.id===debtId);if(!debt)continue;
+  const had=(mine&&arrOf(mine,"payment",debtId))||[];
+  const cancelled=had.filter(p=>d.shared.deleted[delKey("payment",p.id,debtId)]&&!debt.payments.some(v=>v.id===p.id)).reduce((s,p)=>s+ +p.amount,0);
+  if(r2(+c.other+cancelled)===r2(debt.remaining))conf.splice(j,1);
+ }
+ return d;
+}
+
 let loadProblem="";
 function load(){
  let text=null;
@@ -306,7 +346,7 @@ function load(){
  try{
   const raw=JSON.parse(text);
   if(!raw||!raw.users)throw new Error("shape");
-  if(!(raw.schema>=SCHEMA)&&!localStorage.getItem(KEY+"_pre_v5"))localStorage.setItem(KEY+"_pre_v5",text);
+  if(!(raw.schema>=5)&&!localStorage.getItem(KEY+"_pre_v5"))localStorage.setItem(KEY+"_pre_v5",text);
   return migrate(raw);
  }catch(e){
   try{localStorage.setItem(KEY+"_damaged_"+Date.now(),text);}catch(_){}
@@ -341,17 +381,44 @@ function persist(){
  catch(e){toast("تعذر الحفظ على الجهاز. صدّر نسخة احتياطية فورًا.");return false;}
 }
 function commit(){const ok=persist();renderAll();if(ok)scheduleSync();return ok;}
-function audit(action,oldValue,newValue){list("audit").unshift({id:uid(),action,oldValue:oldValue==null?null:clone(oldValue),newValue:newValue==null?null:clone(newValue),by:db.settings.names.yousef,at:new Date().toISOString()});}
+function audit(action,oldValue,newValue){list("audit").unshift({id:uid(),action,oldValue:oldValue==null?null:clone(oldValue),newValue:newValue==null?null:clone(newValue),by:db.settings.names.yousef,at:new Date().toISOString()});me().audit=list("audit").slice(0,AUDIT_MAX);}
+function bury(scope,item,parent,extra){db.shared.deleted[delKey(scope,item.id,parent)]={scope,parent:parent||"",item:clone(item),at:new Date().toISOString(),...extra};}
+/* حذف سجل بكل توابعه */
+function dropRecord(k,id,parent){
+ const a=arrOf(db,k,parent),i=a?a.findIndex(x=>x.id===id):-1;if(i<0)return false;
+ const x=a[i];
+ if(k==="payment"){const d=find("debts",parent),old=clone(d);bury(k,x,parent);a.splice(i,1);d.remaining=r2(+d.remaining+ +x.amount);audit("إلغاء دفعة سداد",old,d);return true;}
+ bury(k,x,parent,k==="work"&&pers().splits[id]?{split:clone(pers().splits[id])}:undefined);
+ audit(k==="tx"?"حذف حركة مالية":k==="extra"?"حذف صرف شخصي":"حذف "+(SPEC[k]?.[0]||"تسجيل عمل"),x,null);
+ a.splice(i,1);
+ if(k==="work"){delete pers().splits[id];const t=txs().find(t=>t.id==="w_"+id);if(t){bury("tx",t);txs().splice(txs().indexOf(t),1);}}
+ const link={abilities:"abilityId",projects:"projectId",learning:"courseId",clients:"clientId"}[k];
+ if(link)for(const c of ["learning","skills","projects","achievements"])list(c).forEach(v=>{if(v[link]===id)v[link]="";});
+ if(k==="debts"){list("dues").filter(v=>v.debt===id).forEach(v=>bury("dues",v));me().dues=list("dues").filter(v=>v.debt!==id);}
+ return true;
+}
 
 /* نافذة موحدة للتأكيد والتعديل (بديل confirm و prompt لأنها بتتمنع في بعض المتصفحات) */
 let closeModal=null;
+const focusables=el=>[...el.querySelectorAll("button,input,select,textarea,a[href],summary")].filter(x=>!x.disabled&&x.offsetParent!==null);
+function trapKeys(e,box,close){
+ if(e.key==="Escape"){e.preventDefault();close();return;}
+ if(e.key!=="Tab")return;
+ const f=focusables(box);if(!f.length)return;
+ const first=f[0],last=f[f.length-1],inside=box.contains(document.activeElement);
+ if(e.shiftKey&&(!inside||document.activeElement===first)){e.preventDefault();last.focus();}
+ else if(!e.shiftKey&&(!inside||document.activeElement===last)){e.preventDefault();first.focus();}
+}
 function modal(title,body,okText,danger,read){
  if(closeModal)closeModal(null);
+ const opener=document.activeElement;
  return new Promise(res=>{
   const w=document.createElement("div");w.className="modal-wrap";
   w.innerHTML=`<form class="modal panel" novalidate role="dialog" aria-modal="true"><h2>${esc(title)}</h2>${body}<p class="modal-err" role="alert"></p><div class="form-actions"><button type="submit" class="primary-btn ${danger?"danger-btn":""}" data-ok>${esc(okText)}</button><button type="button" class="secondary-btn" data-cancel>إلغاء</button></div></form>`;
   document.body.appendChild(w);
-  const done=v=>{closeModal=null;w.remove();res(v);};closeModal=done;
+  const keys=e=>trapKeys(e,w,()=>done(null));
+  const done=v=>{closeModal=null;document.removeEventListener("keydown",keys);w.remove();if(opener?.isConnected)opener.focus();res(v);};closeModal=done;
+  document.addEventListener("keydown",keys);(focusables(w.querySelector(".modal"))[0])?.focus();
   w.querySelector("[data-cancel]").onclick=()=>done(null);
   w.onclick=e=>{if(e.target===w)done(null);};
   w.firstChild.onsubmit=e=>{e.preventDefault();const r=read?read(w):true;if(typeof r==="string"){w.querySelector(".modal-err").textContent=r;return;}done(r);};
@@ -457,6 +524,7 @@ async function saveWork(e){
  const acc=w?$("workAccount").value:"",tid="w_"+item.id,oldTx=txs().find(t=>t.id===tid),others=txs().filter(t=>t.id!==tid);
  const dep=acc&&item.remaining>0?{id:tid,createdAt:oldTx?.createdAt||item.createdAt||new Date().toISOString(),updatedAt:item.updatedAt,by:db.settings.names.yousef,type:"deposit",account:acc,amount:item.remaining,date:item.date,note:"من شغل يوم "+item.date,peer:"تسجيل الشغل"}:null;
  const nextTx=dep?[dep,...others]:others,short=overdraw(nextTx);if(short)return toast("مينفعش تعدل الإيداع المرتبط: "+short);
+ if(oldTx&&!dep)bury("tx",oldTx);if(dep)delete db.shared.deleted[delKey("tx",tid)];
  db.shared.transactions=nextTx;try{localStorage.setItem(KEY+"_dep",acc);}catch(_){}
  pers().splits[item.id]=split;
  const i=list("work").findIndex(x=>x.id===item.id);
@@ -578,11 +646,11 @@ const workDates=from=>new Set(list("work").filter(x=>x.type==="work"&&x.date>=fr
 function stage2(){
  const start=db.stages[1].startDate||"2027-02-01",done=workDates(start).size;
  const planned=new Set();
- for(const h of list("holidays"))for(let d=h.from,i=0;d<=h.to&&i<400;d=addDays(d,1),i++)if(d>=start)planned.add(d);
+ for(const h of list("holidays"))for(let d=h.from,i=0;d<=h.to&&i<3660;d=addDays(d,1),i++)if(d>=start)planned.add(d);
  /* أقرب تاريخ ممكن للوصول لليوم ١٠٠ لو اشتغلنا كل يوم غير الإجازات المخططة */
  let left=Math.max(0,STAGE2_DAYS-done),d=today()<start?start:today(),eta="";
  const worked=workDates(start);
- for(let i=0;left>0&&i<1500;i++,d=addDays(d,1))if(!planned.has(d)&&!worked.has(d)){left--;eta=d;}
+ for(let i=0;left>0&&i<5000;i++,d=addDays(d,1))if(!planned.has(d)&&!worked.has(d)){left--;eta=d;}
  return {start,done,planned:planned.size,left:Math.max(0,STAGE2_DAYS-done),eta,recordedOff:totals(between(start,"9999")).off};
 }
 const currentStage=()=>db.stages.findIndex(s=>!s.done);
@@ -711,7 +779,7 @@ function renderTrip(){
 
 /* ===== الديون ===== */
 function renderDebts(){
- fill("debtList",list("debts"),d=>`<article class="record"><div class="record-top"><h3>${esc(d.name)}</h3><strong>متبقي ${money(d.remaining)}</strong></div><p>الأصل: ${money(d.original)} · المسدد: ${money(d.payments.reduce((a,p)=>a+ +p.amount,0))} · ${esc(d.note||"")}</p>${d.payments.length?`<details><summary>سجل الدفعات (${fmt(d.payments.length)})</summary>${d.payments.map(p=>`<div class="record-meta">${esc(p.date)} · ${money(p.amount)} · ${esc(p.note||"")} <button type="button" class="small secondary-btn" data-act="del" data-k="payment" data-id="${esc(p.id)}" data-parent="${esc(d.id)}">إلغاء الدفعة</button></div>`).join("")}</details>`:""}${btns("debts",d.id)}</article>`,"لا توجد ديون مسجلة.");
+ fill("debtList",list("debts"),d=>`<article class="record"><div class="record-top"><h3>${esc(d.name)}</h3><strong>متبقي ${money(d.remaining)}</strong></div><p>الأصل: ${money(d.original)} · المسدد: ${money(d.payments.reduce((a,p)=>a+ +p.amount,0))} · ${esc(d.note||"")}</p>${d.payments.length?`<details data-key="pay-${esc(d.id)}"><summary>سجل الدفعات (${fmt(d.payments.length)})</summary>${d.payments.map(p=>`<div class="record-meta">${esc(p.date)} · ${money(p.amount)} · ${esc(p.note||"")} <button type="button" class="small secondary-btn" data-act="del" data-k="payment" data-id="${esc(p.id)}" data-parent="${esc(d.id)}">إلغاء الدفعة</button></div>`).join("")}</details>`:""}${btns("debts",d.id)}</article>`,"لا توجد ديون مسجلة.");
  const opt=(sel,arr,f,empty)=>{const el=$(sel),v=el.value;el.innerHTML=arr.length?arr.map(d=>`<option value="${esc(d.id)}">${esc(f(d))}</option>`).join(""):`<option value="">${empty}</option>`;if(arr.some(d=>d.id===v))el.value=v;};
  opt("paymentDebt",list("debts").filter(d=>+d.remaining>0),d=>`${d.name} — ${money(d.remaining)}`,"لا توجد ديون متبقية");
  opt("dDebt",list("debts"),d=>d.name,"أضف دين أولًا");
@@ -734,6 +802,7 @@ function savePayment(e){
 /* ===== بناء القدرات ===== */
 const nameOf=(k,id)=>{const x=find(k,id);return x?x.name||x.title||x.lesson:"";};
 const optionsFor=k=>[["","— بدون ربط —"]].concat(list(k).map(x=>[x.id,x.name||x.title]));
+const linkHtml=u=>/^https?:\/\//i.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`:esc(u);
 function renderGrowth(){
  document.querySelectorAll("select[data-src]").forEach(s=>{const v=s.value;s.innerHTML=optionsFor(s.dataset.src).map(([o,t])=>`<option value="${esc(o)}">${esc(t)}</option>`).join("");if([...s.options].some(o=>o.value===v))s.value=v;});
  const courses=id=>list("learning").filter(x=>(x.abilityId||"")===id),lessons=id=>list("skills").filter(x=>(x.abilityId||"")===id),
@@ -744,7 +813,7 @@ function renderGrowth(){
   ${step("١. التعلم: الكورسات",courses(id),x=>line("learning",x,x.title,`${esc(x.source||"")} · ${fmt(x.hours)} ساعة · ${esc(x.status)}${x.outcome?"\n"+esc(x.outcome):""}`))}
   ${step("دروس وتدريب",lessons(id),x=>line("skills",x,x.lesson,`${fmt(x.hours)} ساعة · ${fmt(x.score)}٪ ${esc(x.practice||"")}${x.courseId?"\nالكورس: "+esc(nameOf("learning",x.courseId)):""}`))}
   ${step("٢. التطبيق: المشروعات",projects(id),x=>line("projects",x,x.title,`${esc(x.date)} · ${money(x.value)}${x.clientId?"\nالعميل: "+esc(nameOf("clients",x.clientId)):""}${x.courseId?"\nالكورس: "+esc(nameOf("learning",x.courseId)):""}`))}
-  ${step("٣. النتائج: الإنجازات",wins(id),x=>line("achievements",x,x.title,`${esc(x.date)} ${esc(x.desc||"")}${x.link?"\n"+esc(x.link):""}${x.projectId?"\nمن مشروع: "+esc(nameOf("projects",x.projectId)):""}`))}</article>`;
+  ${step("٣. النتائج: الإنجازات",wins(id),x=>line("achievements",x,x.title,`${esc(x.date)} ${esc(x.desc||"")}${x.link?"\n"+linkHtml(x.link):""}${x.projectId?"\nمن مشروع: "+esc(nameOf("projects",x.projectId)):""}`))}</article>`;
  const loose=courses("").length+lessons("").length+projects("").length+wins("").length;
  $("growthMap").innerHTML=list("abilities").map(a=>block(a.id,`<h2>${esc(a.name)}</h2><p class="record-meta">${fmt(courses(a.id).concat(lessons(a.id)).reduce((s,x)=>s+(+x.hours||0),0))} ساعة تعلم · ${fmt(projects(a.id).length)} مشروع · ${fmt(wins(a.id).length)} إنجاز</p>${btns("abilities",a.id)}`)).join("")
   +(loose?block("",'<h2>غير مربوط بمهارة</h2><p class="record-meta">اضغط «تعديل» واختر المهارة.</p>'):"")||'<div class="empty">ابدأ بإضافة مهارة.</div>';
@@ -772,7 +841,10 @@ function renderHome(){
  $("monthNet").textContent=money(m.net);$("monthDays").textContent=fmt(m.days);$("monthRemain").textContent=money(m.remaining);
   $("reserveAll").textContent=money(reserveTotal());$("accountsAll").textContent=money(r2(total(balances())-balances().cash));
  $("incomeAll").textContent=money(totals(list("work")).income);
- const mg=periodGoal(today().slice(0,8)+"01",today());$("monthGoal").textContent=mg===null?"—":pct(mg);$("monthGoal").classList.toggle("neg",mg<0);
+ const from=today().slice(0,8)+"01",mt=totals(between(from,today())),target=db.settings.dailyGoal*mt.days,over=mt.days?overrun(from,today()):0,done=r2(mt.income-over);
+ $("monthTarget").textContent=mt.days?money(target):"—";
+ $("monthGoalInfo").textContent=mt.days?`اتحقق ${money(done)} · باقي ${money(Math.max(0,target-done))} · ${fmt(mt.days)} يوم شغل × ${money(db.settings.dailyGoal)}`+(over?` · بعد خصم تجاوز المخصص ${money(over)}`:""):"لسه مفيش أيام شغل الشهر ده.";
+ const mg=periodGoal(from,today());$("monthGoal").textContent=mg===null?"—":pct(mg);$("monthGoal").classList.toggle("neg",mg<0);
  $("stageEta").textContent=stageEtaText();
  const cur=currentStage();$("stageStatus").textContent=cur<0?"كل المراحل مكتملة":"المرحلة "+fmt(cur+1)+" من ٧";
  $("stageCards").innerHTML=db.stages.map((s,i)=>`<article class="stage-card ${s.done?"":i===cur?"current":"locked"}"><div class="stage-number">${s.done?"✓":fmt(i+1)}</div><div><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p></div><span class="stage-percent">${s.done?"مكتملة":fmt(percentOf(s,i))+"٪"}</span></article>`).join("");
@@ -802,9 +874,14 @@ function renderMisc(){
  $("smartBox").innerHTML=`<div class="panel"><h2>أولوياتك</h2><p>${tips.map(esc).join("<br>")||"لا توجد ملاحظات."}</p></div>`+sum("هذا الأسبوع",w)+sum("هذا الشهر",m)+`<div class="panel"><h2>المتبقي النهائي آخر ٦ شهور</h2>${bars(months)}</div>`;
  const t=totals(list("work"));
  $("reportSummary").innerHTML=summaryRows(t,list("work").reduce((m,x)=>x.date<m?x.date:m,today()),today()).concat([["أرصدة الحسابات",money(total(balances()))],["أيام العمل",fmt(t.days)],["أيام الإجازة",fmt(t.off)],["أيام عدم العمل",fmt(t.noWork)],["الديون المتبقية",money(debt)]]).map(([a,b])=>`<div><span>${a}</span><strong>${b}</strong></div>`).join("");
- fill("auditList",[...list("audit")].sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,200),x=>`<article class="record"><div class="record-top"><h3>${esc(x.action)}</h3><span class="tag">${esc(x.by||"")}</span></div><p>${esc(new Date(x.at).toLocaleString("ar-EG"))}</p><details><summary>عرض التفاصيل</summary><pre class="audit-json">${esc(JSON.stringify({قبل:x.oldValue,بعد:x.newValue},null,2))}</pre></details></article>`,"لا توجد تعديلات.");
+ fill("auditList",[...list("audit")].sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,200),x=>`<article class="record"><div class="record-top"><h3>${esc(x.action)}</h3><span class="tag">${esc(x.by||"")}</span></div><p>${esc(new Date(x.at).toLocaleString("ar-EG"))}</p><details data-key="audit-${esc(x.id)}"><summary>عرض التفاصيل</summary><pre class="audit-json">${esc(JSON.stringify({قبل:x.oldValue,بعد:x.newValue},null,2))}</pre></details></article>`,"لا توجد تعديلات.");
 }
-function renderAll(){renderHome();renderWork();renderRange();renderCalendar();renderStages();renderAccounts();renderTrip();renderDebts();renderGrowth();renderMisc();renderConflicts();renderAllow();renderBudget();}
+function renderAll(){const open=new Set([...document.querySelectorAll("details[data-key][open]")].map(d=>d.dataset.key));renderHome();renderWork();renderRange();renderCalendar();renderStages();renderAccounts();renderTrip();renderDebts();renderGrowth();renderMisc();renderConflicts();renderAllow();renderBudget();fillSettings();document.querySelectorAll("details[data-key]").forEach(d=>{if(open.has(d.dataset.key))d.open=true;});}
+/* خانات الإعدادات تتحدث بعد المزامنة، ما عدا اللي المستخدم بيعدلها */
+function fillSettings(){
+ for(const [id,key] of [["dailyGoal","dailyGoal"],["titheRate","tithe"],["allowRate","allowRate"],["allowStart","allowStart"]])if(!$(id).dataset.dirty)$(id).value=db.settings[key];
+ if(!$("allowAll").dataset.dirty)$("allowAll").checked=db.settings.allowAll;
+}
 
 /* ===== التعديل والحذف ===== */
 const abilityField=()=>["abilityId","المهارة","select",optionsFor("abilities")];
@@ -822,7 +899,7 @@ const SPEC={
  dues:["موعد الدين",x=>`${nameOf("debts",x.debt)||find("debts",x.debt)?.name} - ${x.date}`,()=>[["date","الاستحقاق","date"],["pri","الأولوية","select",[["1","1"],["2","2"],["3","3"]]]]],
  allow:["صرف من المخصص",x=>`${personName(x.who)}: ${money(x.amount)} - ${x.date}`,()=>[["who","مين","select",PEOPLE],["amount","المبلغ","number"],["date","التاريخ","date"],["note","ملاحظة"]],o=>o.amount>0&&o.date&&o.date<=today()?"":"راجع المبلغ والتاريخ."],
  orders:["طلبات يوم",x=>`${x.date}: ${x.count} طلب`,()=>[["date","اليوم","date"],["count","العدد","number"]],o=>o.count>0?"":"اكتب العدد."],
- holidays:["الإجازة المخططة",x=>`${x.title} (${x.from} ← ${x.to})`,()=>[["title","الاسم"],["from","من","date"],["to","إلى","date"]],o=>!o.title||!o.from||!o.to||o.from>o.to?"راجع الاسم والتواريخ.":""],
+ holidays:["الإجازة المخططة",x=>`${x.title} (${x.from} ← ${x.to})`,()=>[["title","الاسم"],["from","من","date"],["to","إلى","date"]],o=>!o.title||!o.from||!o.to||o.from>o.to?"راجع الاسم والتواريخ.":diffDays(o.from,o.to)>366?"الإجازة أطول من سنة، راجع التواريخ.":""],
  tripExpenses:["مصروف الرحلة",x=>`${x.note} - ${money(x.amount)}`,()=>[["note","البيان"],["amount","المبلغ","number"],["date","التاريخ","date"]],o=>o.amount>0&&o.date?"":"راجع المبلغ والتاريخ."]
 };
 async function editRecord(k,id){
@@ -835,50 +912,68 @@ async function editRecord(k,id){
  const old=clone(cur);Object.assign(cur,v,{updatedAt:new Date().toISOString()});audit("تعديل "+spec[0],old,cur);if(commit())toast("تم التعديل");
 }
 async function removeRecord(k,id,parent){
- if(k==="budget"){const x=pers().extra.find(v=>v.id===id);if(!x||!await confirmDelete(`صرف شخصي ${personName(x.who)}: ${money(x.amount)} - ${x.date}`))return;pers().extra=pers().extra.filter(v=>v.id!==id);audit("حذف صرف شخصي",x,null);if(commit())toast("تم الحذف");return;}
- let what,run;
+ if(k==="budget"){const x=pers().extra.find(v=>v.id===id);if(!x||!await confirmDelete(`صرف شخصي ${personName(x.who)}: ${money(x.amount)} - ${x.date}`))return;if(dropRecord("extra",id)&&commit())toast("تم الحذف");return;}
+ let what;
  if(k==="work"){const x=find(k,id);if(!x)return;what=`تسجيل ${dayName(x.type)} بتاريخ ${x.date}${x.type==="work"?" (المتبقي "+money(x.remaining)+")":""}`;}
  else if(k==="tx"){const t=txs().find(x=>x.id===id);if(!t)return;const err=overdraw(txs().filter(x=>x.id!==id));if(err)return toast("مينفعش تحذف الحركة: "+err);
-  what=`${txLabel(t)} - ${money(t.amount)} - ${t.date}`;run=()=>{const i=txs().findIndex(x=>x.id===id);if(i<0)return;audit("حذف حركة مالية",txs()[i],null);txs().splice(i,1);};}
- else if(k==="payment"){const d=find("debts",parent),p=d?.payments.find(x=>x.id===id);if(!p)return;what=`دفعة ${money(p.amount)} بتاريخ ${p.date} من دين ${d.name} (هترجع للمتبقي)`;
-  run=()=>{const d=find("debts",parent),i=d?.payments.findIndex(x=>x.id===id);if(!(i>=0))return;const old=clone(d);d.remaining=r2(+d.remaining+ +d.payments[i].amount);d.payments.splice(i,1);audit("إلغاء دفعة سداد",old,d);};}
+  what=`${txLabel(t)} - ${money(t.amount)} - ${t.date}`;}
+ else if(k==="payment"){const d=find("debts",parent),p=d?.payments.find(x=>x.id===id);if(!p)return;what=`دفعة ${money(p.amount)} بتاريخ ${p.date} من دين ${d.name} (هترجع للمتبقي)`;}
  else{const x=find(k,id);if(!x||!SPEC[k])return;what=`${SPEC[k][0]}: ${SPEC[k][1](x)}`;
   if(k==="debts")what+=" (ومعاه دفعاته ومواعيده)";
   if(["abilities","projects","learning","clients"].includes(k))what+=" (السجلات المربوطة هتفضل، والربط بس هيتشال)";}
  if(k==="work"){const short=overdraw(txs().filter(t=>t.id!=="w_"+id));if(short)return toast("اليوم ده مربوط بإيداع اتصرف منه: "+short);}
  if(!await confirmDelete(what))return;
- if(run)run();else{
-  const a=list(k),i=a.findIndex(x=>x.id===id);if(i<0)return;audit("حذف "+(SPEC[k]?.[0]||"تسجيل عمل"),a[i],null);a.splice(i,1);if(k==="work"){delete pers().splits[id];db.shared.transactions=txs().filter(t=>t.id!=="w_"+id);}
-  const link={abilities:"abilityId",projects:"projectId",learning:"courseId",clients:"clientId"}[k];
-  if(link)for(const c of ["learning","skills","projects","achievements"])list(c).forEach(x=>{if(x[link]===id)x[link]="";});
-  if(k==="debts")me().dues=list("dues").filter(x=>x.debt!==id);
- }
+ if(!dropRecord(k,id,parent))return;
  if(commit())toast("تم الحذف");
 }
 
 /* ===== النسخ الاحتياطي ===== */
 function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
 function exportCsv(){
- const cell=v=>{let s=String(v??"");if(typeof v==="string"&&/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+ const cell=v=>{let s=String(v??"");if(typeof v==="string"&&/^[\s=+\-@\t\r\n＝＋－＠]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
  const rows=[["التاريخ","الحالة","إجمالي الدخل","نسبة الهدف ٪","إجمالي المصروفات","صافي الدخل","العشور","الاحتياطي","الصرف الشخصي","صرف آخر","بيان الصرف الآخر","الساعات","الطلبات","المتبقي النهائي","البنزين","الزيت","الصيانة","الشحن","تشغيل آخر","السبب","ملاحظة"],
   ...byDateDesc(list("work")).map(x=>[x.date,dayName(x.type),x.income,x.type==="work"?r2(dayGoal(x)):"",x.ops,x.net,x.tithe,x.reserve,x.personal,x.other||0,x.otherNote,x.hours,x.orders||0,x.remaining,x.fuel,x.oil,x.maintenance,x.topup,x.otherOps,x.reason,x.note])];
  download(`rahla-2027-work-${today()}.csv`,"\uFEFF"+rows.map(r=>r.map(cell).join(",")).join("\r\n"),"text/csv;charset=utf-8");
 }
 const exportBackup=()=>(localStorage.setItem(KEY+"_lastBackup",today()),setTimeout(renderHome),download(`rahla-2027-backup-${today()}.json`,JSON.stringify({...db,localBudget:budget,backupVersion:SCHEMA,exportedAt:new Date().toISOString()},null,2),"application/json"));
+const okDate=d=>typeof d==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+"T12:00:00"))&&iso(new Date(d+"T12:00:00"))===d;
+const okNum=v=>v==null||v===""||((typeof v==="number"||typeof v==="string")&&Number.isFinite(Number(v))&&Number(v)>=0);
+function checkValues(x){
+ const bad=m=>{throw Object.assign(new Error(m),{user:true});};
+ const sh=x.shared?.transactions;if(sh!==undefined&&(!Array.isArray(sh)||!sh.every(isObj)))bad("الحركات المالية");
+ for(const u of Object.values(x.users)){
+  for(const w of u.work||[])if(!okDate(w.date)||![...MONEY_IDS,"personal","hours","orders"].every(k=>okNum(w[k])))bad("يوم شغل "+(w.date||""));
+  for(const d of u.debts||[])if(!okNum(d.original)||!okNum(d.remaining)||(d.payments!==undefined&&(!Array.isArray(d.payments)||!d.payments.every(p=>isObj(p)&&okNum(p.amount)&&(!p.date||okDate(p.date))))))bad("دين "+(d.name||""));
+ }
+ for(const t of sh||[])if(!okNum(t.amount)||(t.date&&!okDate(t.date)))bad("حركة مالية "+(t.date||""));
+}
+/* كل السجلات اللي عليها علامة حذف في البيانات الحالية وموجودة في النسخة */
+const buried=(next,del)=>Object.entries(del).map(([key,t])=>({key,t,x:arrOf(next,t.scope,t.parent)?.find(v=>v.id===t.item.id)})).filter(v=>v.x);
+async function cleanOldCopies(){
+ const old=["_pre_v5","_pre_v31","_budget_pre_v31","_before_sync"].filter(k=>localStorage.getItem(KEY+k)!==null);
+ if(!old.length)return;
+ if(await modal("مساحة التخزين","<p>اتأكد إن ملف النسخة الاحتياطية اتحفظ عندك. تحب أمسح النسخ القديمة اللي على الجهاز؟</p>","الملف عندي، امسح"))old.forEach(k=>localStorage.removeItem(KEY+k));
+}
 function parseBackup(text){
  const x=JSON.parse(text);
  if(!isObj(x)||!isObj(x.users?.yousef)||!isObj(x.settings)||!Array.isArray(x.stages)||![6,7].includes(x.stages.length)||!x.stages.every(isObj))throw new Error("structure");
  for(const u of Object.values(x.users))for(const c of COLLECTIONS)if(u[c]!==undefined&&(!Array.isArray(u[c])||!u[c].every(isObj)))throw new Error("collection");
+ checkValues(x);
  delete x.backupVersion;delete x.exportedAt;delete x.localBudget;
  return migrate(x);
 }
 async function importBackup(file){
  if(file.size>10*1024*1024)return toast("الملف أكبر من ١٠ ميجابايت.");
- let next,local;try{const text=await file.text();next=parseBackup(text);local=JSON.parse(text).localBudget;}catch(e){return toast("النسخة غير صالحة.");}
+ let next,local;try{const text=await file.text();next=parseBackup(text);local=JSON.parse(text).localBudget;}catch(e){return toast("النسخة غير صالحة"+(e.user?": قيمة غلط في "+e.message:"."));}
  const u=next.users.yousef;
- if(!await modal("استعادة نسخة احتياطية",`<p>الملف فيه ${fmt(u.work.length)} يوم، ${fmt(next.shared.transactions.length)} حركة مالية، ${fmt(u.notes.length)} ملاحظة.</p><p>البيانات الحالية هتتستبدل (هتتحفظ منها نسخة أمان على الجهاز). لو المزامنة شغالة، بيانات السيرفر هتتدمج معاها بعد كده.</p>`,"استعادة"))return;
+ const gone=buried(next,db.shared.deleted);
+ const choice=await modal("استعادة نسخة احتياطية",`<p>الملف فيه ${fmt(u.work.length)} يوم، ${fmt(next.shared.transactions.length)} حركة مالية، ${fmt(u.notes.length)} ملاحظة.</p><p>البيانات الحالية هتتستبدل (هتتحفظ منها نسخة أمان على الجهاز). لو المزامنة شغالة، بيانات السيرفر هتتدمج معاها بعد كده.</p>${gone.length?`<label class="check"><input type="checkbox" name="revive"> رجّع كمان ${fmt(gone.length)} سجل اتحذفوا بعد النسخة</label>`:""}`,"استعادة",false,w=>({revive:!!w.querySelector('[name="revive"]')?.checked}));
+ if(!choice)return;
  try{localStorage.setItem(KEY+"_before_restore",JSON.stringify(db));localStorage.removeItem(KEY+"_base");}catch(e){return toast("مفيش مساحة لنسخة الأمان. صدّر JSON الأول.");}
  if(isObj(local)){if(!local.moved)addPersonal(next,local);budget={...freshBudget(),...local,moved:true};saveBudget();}
+ next.shared.deleted={...next.shared.deleted,...clone(db.shared.deleted)};
+ if(choice.revive)for(const {key,x} of buried(next,next.shared.deleted)){x.restoredAt=new Date().toISOString();delete next.shared.deleted[key];}
+ else applyDeletes(next,null,[]);
  db=next;if(commit())toast("تمت الاستعادة");
 }
 
@@ -901,23 +996,32 @@ function merge(base,mine,theirs,path,conf){
  }
  if(isObj(mine)&&isObj(theirs)){
   const out={};for(const k of new Set([...Object.keys(theirs),...Object.keys(mine)])){const v=merge(base?.[k],mine[k],theirs[k],[...path,k],conf);if(v!==undefined)out[k]=v;}
-  if(Array.isArray(out.payments)&&base&&mine.remaining!==base.remaining&&theirs.remaining!==base.remaining){out.remaining=r2(Math.max(0,+mine.remaining+ +theirs.remaining- +base.remaining));const i=conf.findIndex(c=>same(c.path,[...path,"remaining"]));if(i>=0)conf.splice(i,1);}
+  if(Array.isArray(out.payments)&&base&&mine.remaining!==base.remaining&&theirs.remaining!==base.remaining){
+   /* الدمج التلقائي بس لو الفرق على الجهازين سببه دفعات. التعديل اليدوي = تعارض */
+   const paid=d=>r2((d.payments||[]).reduce((s,p)=>s+ +p.amount,0)),byPay=d=>r2(+d.remaining)===r2(+base.remaining-(paid(d)-paid(base)));
+   const at=conf.findIndex(c=>same(c.path,[...path,"remaining"]));
+   if(byPay(mine)&&byPay(theirs)){out.remaining=r2(Math.max(0,+base.remaining-(paid(out)-paid(base))));if(at>=0)conf.splice(at,1);}
+  }
   return out;
  }
  if(mine===undefined)return theirs;
  if(theirs===undefined)return mine;
- if(!["updatedAt","createdAt","ops","net","tithe","remaining_"].includes(path[path.length-1]))conf.push({id:uid(),path,kept:theirs,other:mine,at:new Date().toISOString()});
+ if(!["updatedAt","createdAt","ops","net","tithe","remaining_"].includes(path[path.length-1])&&path[1]!=="deleted")conf.push({id:uid(),path,kept:theirs,other:mine,at:new Date().toISOString()});
  return theirs;
 }
 function pathText(p){const names={users:"",yousef:"",shared:"",work:"الشغل",notes:"ملاحظة",debts:"دين",stages:"مرحلة",settings:"الإعدادات",transactions:"حركة مالية",trip:"الرحلة",car:"السيارة"};return p.map(k=>typeof k==="string"?names[k]??k:"").filter(Boolean).join(" › ");}
+const delText=x=>{const v=x.item,n={work:"يوم شغل",tx:"حركة مالية",extra:"صرف شخصي",payment:"دفعة دين"}[x.scope]||SPEC[x.scope]?.[0]||"سجل";return [n,v.date,v.title||v.name||v.text||v.note||"",v.amount!=null?money(v.amount):v.income!=null?"دخل "+money(v.income):v.remaining!=null?"متبقي "+money(v.remaining):""].filter(Boolean).join(" · ");};
 function renderConflicts(){
  const c=read("_conflicts")||[];
- $("conflictBox").innerHTML=c.length?`<div class="notice warning">فيه ${fmt(c.length)} تعارض: نفس البيان اتعدل على جهازين. اتحفظت نسخة السيرفر، واختار لكل واحد.</div>`+c.map(x=>rec(esc(pathText(x.path)),"",`الحالي: ${esc(JSON.stringify(x.kept))}\nنسخة الجهاز ده: ${esc(JSON.stringify(x.other))}`,`<div class="record-actions"><button type="button" data-act="conf-mine" data-id="${x.id}">استخدم نسخة الجهاز ده</button><button type="button" data-act="conf-keep" data-id="${x.id}">سيب الحالي</button></div>`)).join(""):"";
+ $("conflictBox").innerHTML=c.length?`<div class="notice warning">فيه ${fmt(c.length)} تعارض: نفس البيان اتعدل على جهازين. اتحفظت نسخة السيرفر، واختار لكل واحد.</div>`+c.map(x=>x.type==="del"?rec("سجل اتحذف على جهاز واتعدل على التاني","",esc(delText(x)),`<div class="record-actions"><button type="button" class="danger" data-act="conf-mine" data-id="${esc(x.id)}">احذفه</button><button type="button" data-act="conf-keep" data-id="${esc(x.id)}">سيب السجل</button></div>`):rec(esc(pathText(x.path)),"",`الحالي: ${esc(JSON.stringify(x.kept))}\nنسخة الجهاز ده: ${esc(JSON.stringify(x.other))}`,`<div class="record-actions"><button type="button" data-act="conf-mine" data-id="${x.id}">استخدم نسخة الجهاز ده</button><button type="button" data-act="conf-keep" data-id="${x.id}">سيب الحالي</button></div>`)).join(""):"";
  $("syncFlag").textContent=c.length?`⚠️ ${fmt(c.length)} تعارض مزامنة`:"";
 }
 function resolve(id,useMine){
  const c=read("_conflicts")||[],x=c.find(v=>v.id===id);if(!x)return;
- if(useMine){let o=db;for(let i=0;i<x.path.length-1&&o;i++){const k=x.path[i];o=typeof k==="string"?o[k]:o.find(v=>(v.id??v.key)===k.id);}
+ if(useMine&&x.type==="del"){
+  if(x.scope==="tx"){const err=overdraw(txs().filter(t=>t.id!==x.item.id));if(err)return toast("مينفعش تحذف الحركة: "+err);}
+  dropRecord(x.scope,x.item.id,x.parent);
+ }else if(useMine){let o=db;for(let i=0;i<x.path.length-1&&o;i++){const k=x.path[i];o=typeof k==="string"?o[k]:o.find(v=>(v.id??v.key)===k.id);}
   if(!o)return toast("السجل مش موجود دلوقتي.");const last=x.path[x.path.length-1];
   if(typeof last==="string"){o[last]=x.other;if(o.type==="work"&&o.income!==undefined)recompute(o,db.settings.tithe);audit("حل تعارض مزامنة",x.kept,x.other);}}
  write("_conflicts",c.filter(v=>v.id!==id));commit();
@@ -929,6 +1033,17 @@ async function api(path,method="GET",body,token){
  return r.json();
 }
 async function auth(type,body){const t=await api("/auth/v1/token?grant_type="+type,"POST",body);write("_session",{access:t.access_token,refresh:t.refresh_token,until:Date.now()+(t.expires_in-60)*1000});}
+async function logout(){
+ let ses=read("_session");if(!ses)return say("تم الخروج.");
+ say("جاري الخروج...");let ok=false;
+ try{
+  if(Date.now()>ses.until){await auth("refresh_token",{refresh_token:ses.refresh});ses=read("_session");}
+  /* scope=local: الجهاز ده بس، التاني يفضل داخل */
+  ok=(await fetch(SB+"/auth/v1/logout?scope=local",{method:"POST",headers:{apikey:PK,Authorization:"Bearer "+ses.access}})).ok;
+ }catch(e){}
+ localStorage.removeItem(KEY+"_session");
+ say(ok?"تم الخروج.":"تم الخروج من الجهاز، لكن السيرفر ما أكدش إلغاء الجلسة.");
+}
 let busy=false,timer=0;
 function scheduleSync(){clearTimeout(timer);timer=setTimeout(sync,1500);}
 async function sync(){
@@ -941,13 +1056,14 @@ async function sync(){
    const start=clone(db),conf=[],base=read("_base"),theirs=row&&migrate(row.data);
    let merged=start;
    if(row){merged=migrate(merge(base?migrate(base):undefined,start,theirs,[],conf));
-    for(let i=conf.length-1;i>=0;i--){const p=conf[i].path;if(p.includes("work")&&DERIVED.includes(p[p.length-1]))conf.splice(i,1);}}
+    applyDeletes(merged,theirs,conf,start);
+    for(let i=conf.length-1;i>=0;i--){const p=conf[i].path||[];if(p.includes("work")&&DERIVED.includes(p[p.length-1]))conf.splice(i,1);}}
    if(!row)await api("/rest/v1/rahla_data","POST",{id:"main",data:merged,version:1},ses.access);
    else if(!same(merged,row.data)){const done=await api("/rest/v1/rahla_data?id=eq.main&version=eq."+row.version,"PATCH",{data:merged,version:row.version+1},ses.access);if(!done.length)continue;}
-   if(conf.length)write("_conflicts",[...(read("_conflicts")||[]),...conf]);
+   if(conf.length)write("_conflicts",[...(read("_conflicts")||[]).filter(c=>!conf.some(n=>n.id===c.id)),...conf]);
    const next=migrate(merge(start,clone(db),merged,[],[]));
    write("_base",merged);
-   if(!same(next,db)){write("_before_sync",db);db=next;persist();renderAll();}else renderConflicts();
+   if(!same(next,db)){db=next;persist();renderAll();}else renderConflicts();
    say("آخر مزامنة: "+new Date().toLocaleTimeString("ar-EG"));return;
   }
   say("جهاز تاني بيعدّل دلوقتي، هنحاول تاني.");
@@ -968,8 +1084,10 @@ function init(){
  const accOpts=ACCOUNTS.concat([LEGACY]).map(([v,t])=>`<option value="${v}">${t}</option>`).join("");
  $("txAccount").innerHTML=$("txTo").innerHTML=$("txExAccount").innerHTML=accOpts;$("workAccount").innerHTML='<option value="">بدون إيداع</option>'+ACCOUNTS.map(([v,t])=>`<option value="${v}">${t}</option>`).join("");$("txFilter").innerHTML='<option value="">كل الحسابات</option>'+accOpts;
  $("rStage").innerHTML=defaultStages().map((s,i)=>`<option value="${i+1}">${i+1}. ${s.title}</option>`).join("");
- $("menuBtn").onclick=()=>{$("drawer").classList.remove("hidden");$("scrim").classList.remove("hidden");};
- $("closeDrawer").onclick=$("scrim").onclick=()=>{$("drawer").classList.add("hidden");$("scrim").classList.add("hidden");};
+ $("menuBtn").onclick=()=>{$("drawer").classList.remove("hidden");$("scrim").classList.remove("hidden");$("closeDrawer").focus();};
+ const closeDrawer=()=>{$("drawer").classList.add("hidden");$("scrim").classList.add("hidden");$("menuBtn").focus();};
+ $("closeDrawer").onclick=$("scrim").onclick=closeDrawer;
+ document.addEventListener("keydown",e=>{if(!closeModal&&!$("drawer").classList.contains("hidden"))trapKeys(e,$("drawer"),closeDrawer);});
  $("themeInfo").onclick=()=>toast("البيانات محفوظة على الجهاز. صدّر نسخة احتياطية بانتظام.");
  document.addEventListener("click",e=>{
   const b=e.target.closest("[data-page],[data-go],[data-act]");if(!b)return;
@@ -1004,14 +1122,16 @@ function init(){
  $("prevMonth").onclick=()=>{calDate=new Date(calDate.getFullYear(),calDate.getMonth()-1,1);renderCalendar();};
  $("nextMonth").onclick=()=>{calDate=new Date(calDate.getFullYear(),calDate.getMonth()+1,1);renderCalendar();};
  $("chartView").onchange=renderChart;
- $("exportCsv").onclick=exportCsv;$("exportBackup").onclick=exportBackup;
+ $("exportCsv").onclick=exportCsv;$("exportBackup").onclick=async()=>{exportBackup();await cleanOldCopies();};
  $("importBackup").onchange=e=>{const f=e.target.files[0];e.target.value="";if(f)importBackup(f);};
- for(const [id,key] of [["dailyGoal","dailyGoal"],["titheRate","tithe"],["allowRate","allowRate"],["allowStart","allowStart"]])$(id).value=db.settings[key];
- $("allowAll").checked=db.settings.allowAll;$("monthlyBudget").value=budget.monthly;$("weeklyBudget").value=budget.weekly;
- $("saveSettings").onclick=()=>{const old=clone(db.settings);budget.monthly=Math.max(0,num("monthlyBudget"));budget.weekly=Math.max(0,num("weeklyBudget"));saveBudget();Object.assign(db.settings,{allowAll:$("allowAll").checked,dailyGoal:Math.max(1,num("dailyGoal")),allowRate:Math.max(0,num("allowRate")),allowStart:$("allowStart").value||"2027-01-01",tithe:Math.min(100,Math.max(0,num("titheRate")))});audit("تعديل الإعدادات",old,db.settings);if(commit()){calc();toast("تم حفظ الإعدادات");}};
+ const setIds=["dailyGoal","titheRate","allowRate","allowStart","allowAll"];
+ setIds.forEach(id=>$(id).addEventListener("input",()=>{$(id).dataset.dirty="1";}));
+ $("allowAll").addEventListener("change",()=>{$("allowAll").dataset.dirty="1";toast("تنبيه: الخيار ده بيعيد حساب نسب الهدف والمخصص للفترات اللي فاتت.");});
+ fillSettings();$("monthlyBudget").value=budget.monthly;$("weeklyBudget").value=budget.weekly;
+ $("saveSettings").onclick=()=>{const old=clone(db.settings);budget.monthly=Math.max(0,num("monthlyBudget"));budget.weekly=Math.max(0,num("weeklyBudget"));saveBudget();Object.assign(db.settings,{allowAll:$("allowAll").checked,dailyGoal:Math.max(1,num("dailyGoal")),allowRate:Math.max(0,num("allowRate")),allowStart:$("allowStart").value||"2027-01-01",tithe:Math.min(100,Math.max(0,num("titheRate")))});audit("تعديل الإعدادات",old,db.settings);setIds.forEach(id=>delete $(id).dataset.dirty);if(commit()){calc();toast("تم حفظ الإعدادات");}};
  $("syncForm").onsubmit=async e=>{e.preventDefault();try{await auth("password",{email:val("syEmail"),password:$("syPass").value});$("syPass").value="";say("جاري المزامنة...");await sync();}catch(x){say("فشل الدخول. راجع الإنترنت والإيميل والباسورد.");}};
  $("syNow").onclick=()=>read("_session")?sync():say("سجّل الدخول الأول.");
- $("syOut").onclick=()=>{localStorage.removeItem(KEY+"_session");say("تم الخروج.");};
+ $("syOut").onclick=logout;
  if(read("_session"))say("مسجل الدخول.");
  setDates();$("fromDate").value=today().slice(0,8)+"01";$("toDate").value=today();
  adoptLocalBudget();resetWork();renderAll();persist();
